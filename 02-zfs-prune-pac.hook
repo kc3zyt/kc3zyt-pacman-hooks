@@ -1,0 +1,13 @@
+#https://gist.github.com/Adito5393/1f1b53ba907f52fd39e09e93453269c8
+
+[Trigger]
+Operation = Upgrade
+Operation = Remove
+Type = Package
+Target = *
+
+[Action]
+Description = Pruning ZFS snapshots...
+When = PostTransaction
+Exec = /usr/bin/zfs-prune-snapshots 2w
+
