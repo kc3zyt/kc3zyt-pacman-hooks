@@ -3,11 +3,12 @@
 [Trigger]
 Operation = Upgrade
 Operation = Remove
+Operation = Install
 Type = Package
 Target = *
 
 [Action]
 Description = Pruning ZFS snapshots...
 When = PostTransaction
-Exec = /usr/bin/zfs-prune-snapshots 2w
+Exec = /usr/bin/zfs-prune-snapshots 2w thalim/sys/arch/ROOT/default
 
